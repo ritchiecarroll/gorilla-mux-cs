@@ -157,10 +157,10 @@ public static partial class mux_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class muxᴛMatcherFunc {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Match(this MatcherFunc m, ж<http.Request> Ꮡr, ж<RouteMatch> Ꮡmatch) => mux_package.Match⁔(m, Ꮡr, Ꮡmatch);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool Match(this MatcherFunc m, ж<http.Request> Ꮡr, ж<RouteMatch> Ꮡmatch) => mux_package.Match⁔(m, Ꮡr, Ꮡmatch);
 }
 partial class muxᴛMiddlewareFunc {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static http.Handler Middleware(this MiddlewareFunc mw, http.Handler handler) => mux_package.Middleware⁔(mw, handler);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static http.Handler Middleware(this MiddlewareFunc mw, http.Handler handler) => mux_package.Middleware⁔(mw, handler);
 }
 partial class muxᴛRoute {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool SkipClean(this ref Route r) => mux_package.SkipClean⁔(ref r);
@@ -196,13 +196,13 @@ partial class muxᴛRoute {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (@string, error) GetHostTemplate(this ref Route r) => mux_package.GetHostTemplate⁔(ref r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<@string>, error) GetVarNames(this ref Route r) => mux_package.GetVarNames⁔(ref r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (map<@string, @string>, error) prepareVars(this ref Route r, params ꓸꓸꓸstring pairsʗp) => mux_package.prepareVars⁔(ref r, pairsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static map<@string, @string> buildVars(this ref Route r, map<@string, @string> m) => mux_package.buildVars⁔(ref r, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static map<@string, @string> buildVars(this ref Route r, map<@string, @string> m) => mux_package.buildVars⁔(ref r, m);
 }
 partial class muxᴛRouter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Use(this ref Router r, params ꓸꓸꓸMiddlewareFunc mwfʗp) => mux_package.Use⁔(ref r, mwfʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void useInterface(this ref Router r, middleware mw) => mux_package.useInterface⁔(ref r, mw);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Match(this ref Router r, ж<http.Request> Ꮡreq, ж<RouteMatch> Ꮡmatch) => mux_package.Match⁔(ref r, Ꮡreq, Ꮡmatch);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void ServeHTTP(this ref Router r, http.ResponseWriter w, ж<http.Request> Ꮡreq) => mux_package.ServeHTTP⁔(ref r, w, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void ServeHTTP(this ref Router r, http.ResponseWriter w, ж<http.Request> Ꮡreq) => mux_package.ServeHTTP⁔(ref r, w, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Route> Get(this ref Router r, @string name) => mux_package.Get⁔(ref r, name);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Route> GetRoute(this ref Router r, @string name) => mux_package.GetRoute⁔(ref r, name);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Router> StrictSlash(this ж<Router> Ꮡr, bool value) => mux_package.StrictSlash⁔(Ꮡr, value);
